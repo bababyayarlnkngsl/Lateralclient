@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "lateralclient",
+  "version": "1.0.0",
+  "name": "Lateral Client",
+  "description": "Mavi gradyan tasarımlı Lateral Client modu.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.lateral.client.LateralClient"
+    ]
+  },
+  "mixins": [
+    "lateralclient.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
